@@ -1,5 +1,5 @@
 {
-  "name": "@zuojipeng/my-ui",
+  "name": "@lens/my-ui",
   "version": "1.0.1",
   "description": "基于 React + TypeScript + Tailwind 的 UI 组件库",
   "type": "module",

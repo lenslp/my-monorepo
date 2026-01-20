@@ -2,7 +2,7 @@ import { createRoot } from "react-dom/client";
 import { RouterProvider } from "react-router-dom";
 import { WagmiProvider } from 'wagmi';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { wagmiConfig } from '@zuojipeng/my-libs/wagmi';
+import { wagmiConfig } from '@lens/my-libs/wagmi';
 import { ErrorBoundary } from './components/common';
 import router from "./routers";
 import "./style.css";

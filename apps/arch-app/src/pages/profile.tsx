@@ -18,7 +18,7 @@ import {
   USER_PROFILE_ADDRESS,
   USER_PROFILE_ABI,
 } from '../../costruct.config';
-import { CURRENT_CHAIN_ID, injectedConnector } from '@zuojipeng/my-libs/wagmi';
+import { CURRENT_CHAIN_ID, injectedConnector } from '@lens/my-libs/wagmi';
 import type { Course } from '../types/course';
 
 /**

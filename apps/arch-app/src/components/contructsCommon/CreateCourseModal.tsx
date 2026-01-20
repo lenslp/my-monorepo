@@ -2,8 +2,8 @@ import React, { useState, useEffect, useRef, ChangeEvent, FormEvent } from 'reac
 import { parseUnits, decodeEventLog, type Log } from 'viem';
 import { useWriteContract, useWaitForTransactionReceipt, usePublicClient } from 'wagmi';
 import { COURSE_PLATFORM_ADDRESS, COURSE_PLATFORM_ABI } from '../../../costruct.config';
-import { CURRENT_CHAIN_ID } from '@zuojipeng/my-libs/wagmi';
-import { useImmer } from '@zuojipeng/my-hooks';
+import { CURRENT_CHAIN_ID } from '@lens/my-libs/wagmi';
+import { useImmer } from '@lens/my-hooks';
 import PinataUpload from './PinataUpload';
 
 // 类型定义

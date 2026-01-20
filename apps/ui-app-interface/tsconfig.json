@@ -17,8 +17,8 @@
     "jsx": "react-jsx",
     "baseUrl": ".",
     "paths": {
-      "@zuojipeng/my-ui": ["../../packages/my-ui/src/index.ts"],
-      "@zuojipeng/my-ui/*": ["../../packages/my-ui/src/*"]
+      "@lens/my-ui": ["../../packages/my-ui/src/index.ts"],
+      "@lens/my-ui/*": ["../../packages/my-ui/src/*"]
     }
   },
   "include": ["src", ".storybook"]

@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { Button } from "@zuojipeng/my-ui";
+import { Button } from "@lens/my-ui";
 
 const meta: Meta<typeof Button> = {
   title: "Components/Button",

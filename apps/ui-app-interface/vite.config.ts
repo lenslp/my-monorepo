@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      "@zuojipeng/my-ui": path.resolve(__dirname, "../../packages/my-ui/src"),
+      "@lens/my-ui": path.resolve(__dirname, "../../packages/my-ui/src"),
     },
   },
 });

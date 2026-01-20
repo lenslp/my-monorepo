@@ -1,11 +1,11 @@
-# @zuojipeng/my-hooks
+# @lens/my-hooks
 
 React Hooks 工具库，提供常用的自定义 Hooks。
 
 ## 安装
 
 ```bash
-pnpm install @zuojipeng/my-hooks
+pnpm install @lens/my-hooks
 ```
 
 ## Hooks 列表
@@ -15,7 +15,7 @@ pnpm install @zuojipeng/my-hooks
 使用 Immer 简化复杂状态更新。
 
 ```typescript
-import { useImmer } from '@zuojipeng/my-hooks';
+import { useImmer } from '@lens/my-hooks';
 
 const [state, setState] = useImmer({ count: 0, user: { name: 'John' } });
 
@@ -31,7 +31,7 @@ setState(draft => {
 防抖处理，延迟更新值。
 
 ```typescript
-import { useDebounce } from '@zuojipeng/my-hooks';
+import { useDebounce } from '@lens/my-hooks';
 
 const [searchTerm, setSearchTerm] = useState('');
 const debouncedSearchTerm = useDebounce(searchTerm, 300);
@@ -49,7 +49,7 @@ useEffect(() => {
 同步 React 状态与 localStorage。
 
 ```typescript
-import { useLocalStorage } from '@zuojipeng/my-hooks';
+import { useLocalStorage } from '@lens/my-hooks';
 
 const [theme, setTheme] = useLocalStorage('theme', 'light');
 

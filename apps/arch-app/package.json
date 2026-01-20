@@ -35,12 +35,12 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zuojipeng/my-frontend-arch.git"
+    "url": "https://github.com/lens/my-frontend-arch.git"
   },
   "bugs": {
-    "url": "https://github.com/zuojipeng/my-frontend-arch/issues"
+    "url": "https://github.com/lens/my-frontend-arch/issues"
   },
-  "homepage": "https://github.com/zuojipeng/my-frontend-arch#readme",
+  "homepage": "https://github.com/lens/my-frontend-arch#readme",
   "engines": {
     "node": ">=20.0.0",
     "npm": ">=9.0.0"
@@ -82,8 +82,8 @@
     "@tailwindcss/postcss": "^4.1.17",
     "@tanstack/react-query": "^5.90.12",
     "@wagmi/core": "^3.0.0",
-    "@zuojipeng/my-libs": "workspace:*",
-    "@zuojipeng/my-hooks": "workspace:*",
+    "@lens/my-libs": "workspace:*",
+    "@lens/my-hooks": "workspace:*",
     "axios": "^1.13.2",
     "immer": "^11.0.1",
     "jszip": "^3.10.1",

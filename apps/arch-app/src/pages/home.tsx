@@ -14,7 +14,7 @@ import {
   YD_TOKEN_ADDRESS,
   YD_TOKEN_ABI,
 } from '../../costruct.config.js';
-import { CURRENT_CHAIN_ID, IS_LOCAL_CHAIN } from '@zuojipeng/my-libs/wagmi';
+import { CURRENT_CHAIN_ID, IS_LOCAL_CHAIN } from '@lens/my-libs/wagmi';
 import CreateCourseModal from '@/components/contructsCommon/CreateCourseModal';
 import PurchaseCourseModal from '@/components/contructsCommon/PurchaseCourseModal';
 import CourseContentViewer from '@/components/contructsCommon/CourseContentViewer';

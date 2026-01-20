@@ -11,7 +11,7 @@ import {
 } from 'wagmi';
 import { Link } from 'react-router-dom';
 import { YD_STAKING_ADDRESS, YD_STAKING_ABI } from '../../costruct.config';
-import { injectedConnector } from '@zuojipeng/my-libs/wagmi';
+import { injectedConnector } from '@lens/my-libs/wagmi';
 
 interface TierData {
   minAmount: bigint;

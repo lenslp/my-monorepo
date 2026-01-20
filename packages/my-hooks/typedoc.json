@@ -7,7 +7,7 @@
   "excludeProtected": true,
   "excludeExternals": true,
   "readme": "README.md",
-  "name": "@zuojipeng/my-hooks",
+  "name": "@lens/my-hooks",
   "includeVersion": true,
   "sort": ["source-order"],
   "visibilityFilters": {

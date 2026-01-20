@@ -1,5 +1,5 @@
 import type { Preview } from "@storybook/react";
-import "@zuojipeng/my-ui/styles.css";
+import "@lens/my-ui/styles.css";
 
 const preview: Preview = {
   parameters: {

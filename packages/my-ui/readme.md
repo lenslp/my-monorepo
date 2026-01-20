@@ -1,4 +1,4 @@
-# @zuojipeng/my-ui
+# @lens/my-ui
 
 基于 **React + TypeScript + Tailwind CSS v4** 的 UI 组件库（配套 Storybook 预览），适用于项目快速搭建与一致性设计落地。
 
@@ -7,7 +7,7 @@
 > 本包为 ESM（`"type": "module"`），请确保你的项目构建链支持 ESM。
 
 ```bash
-pnpm add @zuojipeng/my-ui
+pnpm add @lens/my-ui
 ```
 
 ### Peer Dependencies
@@ -24,7 +24,7 @@ pnpm add @zuojipeng/my-ui
 本包会产出一个可直接引用的样式文件：
 
 ```ts
-import "@zuojipeng/my-ui/styles.css";
+import "@lens/my-ui/styles.css";
 ```
 
 > 建议在应用入口（如 `main.tsx` / `app.tsx`）最早位置引入一次即可。
@@ -32,7 +32,7 @@ import "@zuojipeng/my-ui/styles.css";
 ### 2) 使用组件
 
 ```tsx
-import { Badge, Button, Card, Input } from "@zuojipeng/my-ui";
+import { Badge, Button, Card, Input } from "@lens/my-ui";
 
 export function Demo() {
   return (
@@ -67,9 +67,9 @@ export function Demo() {
 
 - **组件**：`Button` / `Input` / `Badge` / `Card`
 - **类型**：从包入口导出（`src/types.ts`）
-- **样式**：`@zuojipeng/my-ui/styles.css`
+- **样式**：`@lens/my-ui/styles.css`
 
-> 组件与类型均从 `@zuojipeng/my-ui` 包入口导出。
+> 组件与类型均从 `@lens/my-ui` 包入口导出。
 
 ## 开发与构建（Monorepo）
 
@@ -82,7 +82,7 @@ pnpm install
 ### 构建组件库
 
 ```bash
-pnpm -F @zuojipeng/my-ui build
+pnpm -F @lens/my-ui build
 ```
 
 > `build` 会先编译 Tailwind CSS，再使用 `tsup` 产出 ESM/CJS 与类型声明。

@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter, Button } from "@zuojipeng/my-ui";
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter, Button } from "@lens/my-ui";
 
 const meta: Meta<typeof Card> = {
   title: "Components/Card",

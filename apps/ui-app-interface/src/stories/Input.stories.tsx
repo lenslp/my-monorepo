@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { Input } from "@zuojipeng/my-ui";
+import { Input } from "@lens/my-ui";
 
 const meta: Meta<typeof Input> = {
   title: "Components/Input",

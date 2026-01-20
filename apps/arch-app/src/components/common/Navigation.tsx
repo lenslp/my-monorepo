@@ -2,7 +2,7 @@ import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAccount, useConnect, useDisconnect, useReadContract } from "wagmi";
 import { formatUnits } from "viem";
-import { injectedConnector } from "@zuojipeng/my-libs/wagmi";
+import { injectedConnector } from "@lens/my-libs/wagmi";
 import { YD_TOKEN_ADDRESS, YD_TOKEN_ABI } from "../../../costruct.config";
 
 const Navigation: React.FC = () => {

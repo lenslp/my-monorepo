@@ -10,7 +10,7 @@ import {
 } from 'wagmi';
 import { Link } from 'react-router-dom';
 import { YD_FAUCET_ADDRESS, YD_FAUCET_ABI, YD_TOKEN_ADDRESS, YD_TOKEN_ABI } from '../../costruct.config';
-import { injectedConnector } from '@zuojipeng/my-libs/wagmi';
+import { injectedConnector } from '@lens/my-libs/wagmi';
 
 function FaucetPage() {
   const [mounted, setMounted] = useState<boolean>(false);

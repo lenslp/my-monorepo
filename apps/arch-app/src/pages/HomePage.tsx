@@ -13,7 +13,7 @@ import {
   YD_TOKEN_ADDRESS,
   YD_TOKEN_ABI,
 } from '../../costruct.config';
-import { CURRENT_CHAIN_ID, IS_LOCAL_CHAIN, injectedConnector } from '@zuojipeng/my-libs/wagmi';
+import { CURRENT_CHAIN_ID, IS_LOCAL_CHAIN, injectedConnector } from '@lens/my-libs/wagmi';
 import { useCourses } from '../hooks/useCourses';
 import CourseCard from '../components/contructsCommon/CourseCard';
 import PurchaseCourseModal from '../components/contructsCommon/PurchaseCourseModal';

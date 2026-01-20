@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { Badge } from "@zuojipeng/my-ui";
+import { Badge } from "@lens/my-ui";
 
 const meta: Meta<typeof Badge> = {
   title: "Components/Badge",

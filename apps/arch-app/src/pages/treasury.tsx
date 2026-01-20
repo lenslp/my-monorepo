@@ -15,7 +15,7 @@ import {
   INSTRUCTOR_YIELD_ADDRESS,
   INSTRUCTOR_YIELD_ABI,
 } from '../../costruct.config';
-import { CURRENT_CHAIN_ID, injectedConnector } from '@zuojipeng/my-libs/wagmi';
+import { CURRENT_CHAIN_ID, injectedConnector } from '@lens/my-libs/wagmi';
 
 /**
  * 作者理财页面 - Treasury Management

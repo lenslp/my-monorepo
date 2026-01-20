@@ -15,7 +15,7 @@ import {
   COURSE_PLATFORM_ABI,
   COURSE_PURCHASE_ABI,
 } from '../../../costruct.config';
-import { CURRENT_CHAIN_ID } from '@zuojipeng/my-libs/wagmi';
+import { CURRENT_CHAIN_ID } from '@lens/my-libs/wagmi';
 import type { Course } from '../../types/course';
 
 // 类型定义
